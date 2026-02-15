@@ -1,0 +1,21 @@
+{
+  "name": "smart-parking-be",
+  "version": "1.0.0",
+  "description": "Smart parking lot backend - entry/exit, allocation, fee calculation",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "init-db": "node src/scripts/initDb.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1",
+    "mysql2": "^3.11.0"
+  }
+}
